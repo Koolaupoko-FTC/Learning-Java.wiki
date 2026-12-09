@@ -36,7 +36,7 @@ Quick start: [FTC Android Setup video](https://www.youtube.com/watch?v=_ZIYtNadJ
 - **Program:** FIRST Tech Challenge (FTC). The 2026–27 game is **BIOBUZZ** (FIRST CANOPY season).
 - **"REV2"** = the desktop environment that works with the REV Control Hub (robot runs the FTC SDK). **TBD:** exact product name/version; confirm hardware and drivetrain.
 - **Language:** Java.
-- **GitHub:** team org is **Koolaupoko-FTC** (github.com/Koolaupoko-FTC). SSH access verified 2026-12-04 (account `shion-tempest`). Repos: `Learning-Java` (public).
+- **GitHub:** team org is **Koolaupoko-FTC** (github.com/Koolaupoko-FTC). SSH access verified 2026-12-04 (account `shion-tempest`). Repos (all public): `Learning-Java`, `Learning-CAD`, `Learning-Program-Management`.
 
 ## Working assumptions (please confirm)
 - **"REV-supplied simulator":** REV doesn't ship one. The likely candidate is **FTCSim** (ftcsim.org, from FIRST Canada; Blocks + OnBot Java in the browser). **TBD:** confirm with the juniors.
