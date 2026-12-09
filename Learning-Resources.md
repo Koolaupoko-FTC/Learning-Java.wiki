@@ -101,6 +101,11 @@ See [[Coding Drills]]. 🤖 drills are robot-time; L5.5 is a teach-back.
 | 📖 | **Engineering Portfolio Library** (community archive of award-winning portfolios) |
 | 🎬 | REV Robotics YouTube: engineering portfolio videos; r/FTC "Portfolio Workshop" posts |
 | 🔧 | Run the team's own Kanban board and stand-ups (see [[Roadmap]]) |
+| 🎬 | *Intro to Motors: Speed-Torque Curve* ([video](https://www.youtube.com/watch?v=lIy8C_yAZ3A)), This is Automation: background for the motor health test |
+| 🎮 | Spectrum 3847 [Motors and Power](https://spectrum3847.org/training/motors/) interactive course |
+| 📖 | FTC Docs Tech Tips: [Battery Care](https://ftc-docs.firstinspires.org/en/latest/tech_tips/tech-tips/tech-tip-battery-care/tech-tip-battery-care.html), [Battery Voltage Sag](https://ftc-docs.firstinspires.org/en/latest/tech_tips/tech-tips/tech-tip-battery-voltage-sag/tech-tip-battery-voltage-sag.html) |
+| 📖 | CTR Electronics [Motor Testing Lab methodology](https://motors.ctr-electronics.com/dyno/) (Owner level) |
+| 🔧 | Parts / hours / motor logs: see [[Program Management and HR Track]] → *Parts, hours and motor health* |
 
 **Note:** FTC judging now uses a **15-page Engineering Portfolio** (not the old open-ended notebook). Keep a running internal log and distil it into the portfolio.
 
