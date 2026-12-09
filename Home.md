@@ -20,7 +20,7 @@ The wiki is the hub. Each track page links to the repo where its work lives; the
 | Wiki page | Repo | Status |
 |---|---|---|
 | [[Coding Track]] | [Learning-Java](https://github.com/Koolaupoko-FTC/Learning-Java) (README) | ✅ Live |
-| [[Coding Drills]] | [Learning-Java/drills](https://github.com/Koolaupoko-FTC/Learning-Java/tree/main/drills) | ✅ Live (move to its own `coding-drills` repo once created) |
+| [[Coding Drills]] | [Learning-Java/drills](https://github.com/Koolaupoko-FTC/Learning-Java/tree/main/drills) | ✅ Live (subfolder of Learning-Java) |
 | [[CAD Track]] | [Learning-CAD](https://github.com/Koolaupoko-FTC/Learning-CAD) (README) | ✅ Live |
 | [[Simulation Track]] | `simulation` | ⏳ Repo not created yet |
 | [[Program Management and HR Track]] | [Learning-Program-Management](https://github.com/Koolaupoko-FTC/Learning-Program-Management) (README) | ✅ Live |
