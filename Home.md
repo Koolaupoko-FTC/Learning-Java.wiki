@@ -21,9 +21,9 @@ The wiki is the hub. Each track page links to the repo where its work lives; the
 |---|---|---|
 | [[Coding Track]] | [Learning-Java](https://github.com/Koolaupoko-FTC/Learning-Java) (README) | ✅ Live |
 | [[Coding Drills]] | [Learning-Java/drills](https://github.com/Koolaupoko-FTC/Learning-Java/tree/main/drills) | ✅ Live (move to its own `coding-drills` repo once created) |
-| [[CAD Track]] | [Learning-CAD](https://github.com/Koolaupoko-FTC/Learning-CAD) (README) | 🟡 Repo exists; README waiting on write access |
+| [[CAD Track]] | [Learning-CAD](https://github.com/Koolaupoko-FTC/Learning-CAD) (README) | ✅ Live |
 | [[Simulation Track]] | `simulation` | ⏳ Repo not created yet |
-| [[Program Management and HR Track]] | [Learning-Program-Management](https://github.com/Koolaupoko-FTC/Learning-Program-Management) (README) | 🟡 Repo exists; README waiting on write access |
+| [[Program Management and HR Track]] | [Learning-Program-Management](https://github.com/Koolaupoko-FTC/Learning-Program-Management) (README) | ✅ Live |
 | Robot code | `robot-2027` (FtcRobotController fork) | ⏳ Repo not created yet |
 | [[Home]] / [[Roadmap]] / [[Learning Resources]] | This wiki (later also the org profile in a `.github` repo) | ✅ Live |
 
