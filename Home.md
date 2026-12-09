@@ -11,7 +11,7 @@
 | [[CAD Track]] | Draft v1: Onshape primary; units, drills, sim export routes |
 | [[Learning Resources]] | Draft v1: videos, reading, sims and hands-on, per track |
 | [[Simulation Track]] | **TBD**: detail page (outline in Roadmap; export rules in CAD Track) |
-| [[Program Management and HR Track]] | **TBD**: detail page (outline lives in Roadmap) |
+| [[Program Management and HR Track]] | Draft v1: levels, units, HR practices, templates |
 | [[Team Roster and Skills Matrix]] | **TBD** |
 
 ## Repo map
@@ -21,8 +21,9 @@ The wiki is the hub. Each track page links to the repo where its work lives; the
 |---|---|---|
 | [[Coding Track]] | [Learning-Java](https://github.com/Koolaupoko-FTC/Learning-Java) (README) | ✅ Live |
 | [[Coding Drills]] | [Learning-Java/drills](https://github.com/Koolaupoko-FTC/Learning-Java/tree/main/drills) | ✅ Live (move to its own `coding-drills` repo once created) |
-| [[CAD Track]] | `cad` (Onshape links, export notes) | ⏳ Repo not created yet |
+| [[CAD Track]] | [Learning-CAD](https://github.com/Koolaupoko-FTC/Learning-CAD) (README) | ✅ Live |
 | [[Simulation Track]] | `simulation` | ⏳ Repo not created yet |
+| [[Program Management and HR Track]] | [Learning-Program-Management](https://github.com/Koolaupoko-FTC/Learning-Program-Management) (README) | ✅ Live |
 | Robot code | `robot-2027` (FtcRobotController fork) | ⏳ Repo not created yet |
 | [[Home]] / [[Roadmap]] / [[Learning Resources]] | This wiki (later also the org profile in a `.github` repo) | ✅ Live |
 
@@ -52,6 +53,7 @@ Quick start: [FTC Android Setup video](https://www.youtube.com/watch?v=_ZIYtNadJ
 - [ ] Meeting cadence and length?
 - [ ] Student laptops: Chromebooks or Windows/Mac?
 - [ ] Is the codebase in Git / GitHub today?
+- [x] Repos created: Learning-Java, Learning-CAD, Learning-Program-Management
 - [x] GitHub home for this wiki: Learning-Java wiki in the Koolaupoko-FTC org
 - [ ] Create the remaining repos (see Repo map); the hub may later move to the org profile
 - [ ] Remaining competition dates this season?

@@ -60,7 +60,7 @@ Onshape is the team tool: browser-based, no slow uploads, live collaboration, FT
 | Owner | Top-down design, design for manufacture, sim-ready assemblies | Design a mechanism, simulate it, defend it at design review |
 
 ## Track 4: Program management (teen-sized)
-Detail: [[Program Management and HR Track]] (**TBD**)
+Detail: [[Program Management and HR Track]]
 
 | Topic | What it looks like for teens |
 |---|---|

@@ -2,6 +2,8 @@
 
 Back to [[Home]] · [[Roadmap]] · [[Learning Resources]] · Related: [[Simulation Track]]
 
+📂 **Repo:** [Learning-CAD](https://github.com/Koolaupoko-FTC/Learning-CAD): this page is its README.
+
 ## Decision
 - **Primary tool: Onshape.** It's browser-based, so there are no slow uploads and it works on any laptop. Several students can edit the same model at once, FIRST community parts libraries are built in, and FIRST teams get it free.
 - **Fusion is only a bridge**, used for one job: getting a design into Autodesk Synthesis (see *Getting designs into a simulator* below). One trained student does that step at design-review time. Nobody else needs Fusion day to day.
